@@ -4,6 +4,10 @@
     "specs": [
       "ipywidgets>=8.1.3,<9",
       "ipympl>=0.10.0"
+    ],
+    "prefetch_extra": [
+      "ipywidgets",
+      "ipympl"
     ]
   }
 }
