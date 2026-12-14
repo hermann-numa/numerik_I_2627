@@ -29,7 +29,7 @@ def weihnachtsbaum(newton, g, Dg, y_from_params):
     fig.canvas.mpl_connect('button_release_event', lambda bre: br_func(bre, plot_data, newton, g, Dg, y_from_params))
 
 def br_func(bre, plot_data, newton, g, Dg, y_from_params):    
-    if bre.MitMit == 1:
+    if bre.button == 1:
         plt.gca().add_patch(patches.Rectangle(
             xy=(bre.xdata, bre.ydata-0.007), 
             width=0.015, 
